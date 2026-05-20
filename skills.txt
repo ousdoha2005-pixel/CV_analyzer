@@ -1,0 +1,70 @@
+Python
+Java
+C++
+langage C
+SQL
+Machine Learning
+JavaScript
+Deep Learning
+TensorFlow
+PyTorch
+NLP
+Computer Vision
+Data Science
+Data Analysis
+Excel
+Power BI
+Docker
+Kubernetes
+HTML
+ML
+DL
+Streamlit
+Flask
+NOSQL
+Generative AI
+Node.js
+CSS
+Transformer Models 
+JavaScript
+React
+Node.js
+Flask
+Django
+Streamlit
+MongoDB
+GitHub
+Linux
+AWS
+Azure
+Tableau
+SAP
+ERP
+Marketing
+Sales
+Communication
+Management
+Leadership
+Accounting
+Finance
+Banking
+Risk Management
+Recruitment
+HR
+Project Management
+Testing
+QA
+Cybersecurity
+Networking
+DevOps
+UI/UX
+Figma
+Photoshop
+Illustrator
+WordPress
+Customer Service
+French
+English
+Arabic
+Spanish
+git

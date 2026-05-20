@@ -1,0 +1,76 @@
+{
+  "lang":"en",
+  "name":"pipeline",
+  "version":"0.0.0",
+  "spacy_version":">=3.8.14,<3.9.0",
+  "description":"",
+  "author":"",
+  "email":"",
+  "url":"",
+  "license":"",
+  "spacy_git_version":"0069cf9",
+  "vectors":{
+    "width":0,
+    "vectors":0,
+    "keys":0,
+    "name":null,
+    "mode":"default"
+  },
+  "labels":{
+    "tok2vec":[
+
+    ],
+    "ner":[
+      "DEGREE",
+      "EMAIL ADDRESS",
+      "PHONE NUMBER",
+      "SKILLS",
+      "UNIVERSITY"
+    ]
+  },
+  "pipeline":[
+    "tok2vec",
+    "ner"
+  ],
+  "components":[
+    "tok2vec",
+    "ner"
+  ],
+  "disabled":[
+
+  ],
+  "performance":{
+    "ents_f":0.9808917197,
+    "ents_p":0.9871794872,
+    "ents_r":0.9746835443,
+    "ents_per_type":{
+      "DEGREE":{
+        "p":0.9827586207,
+        "r":0.9827586207,
+        "f":0.9827586207
+      },
+      "PHONE NUMBER":{
+        "p":1.0,
+        "r":0.9285714286,
+        "f":0.962962963
+      },
+      "SKILLS":{
+        "p":1.0,
+        "r":1.0,
+        "f":1.0
+      },
+      "UNIVERSITY":{
+        "p":1.0,
+        "r":1.0,
+        "f":1.0
+      },
+      "EMAIL ADDRESS":{
+        "p":1.0,
+        "r":1.0,
+        "f":1.0
+      }
+    },
+    "tok2vec_loss":53.8665313968,
+    "ner_loss":23.4568782704
+  }
+}
